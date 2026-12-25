@@ -1,497 +1,416 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Pranav Alok | Portfolio</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pranav Alok — Research &amp; Analytics Portfolio</title>
+  <meta name="description" content="Personal research and professional portfolio of Pranav Alok, B.Sc. Analytics and Sustainability Studies at Tata Institute of Social Sciences, Mumbai (2023–2027). Focus on climate analytics, input-output economics, sustainability policy, GIS, and statistical modelling.">
+  <meta name="author" content="Pranav Alok">
+  <meta name="theme-color" content="#f7f5f0">
+  <link rel="canonical" href="https://pranav-alok.github.io/">
 
+  <!-- Social sharing metadata (Open Graph & Twitter) -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Pranav Alok">
+  <meta property="og:title" content="Pranav Alok — Research &amp; Analytics Portfolio">
+  <meta property="og:description" content="B.Sc. Analytics and Sustainability Studies at TISS Mumbai (2023–2027). Research interests in climate analytics, input-output economics, sustainability policy, spatial analytics, and statistical modelling.">
+  <meta property="og:url" content="https://pranav-alok.github.io/">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Pranav Alok — Research &amp; Analytics Portfolio">
+  <meta name="twitter:description" content="Personal research and professional portfolio of Pranav Alok (TISS Mumbai, 2023–2027).">
+
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+
+  <!-- Optional Google Fonts with system serif/sans/mono fallbacks -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet">
 
-  <style>
-    *{
-      margin:0;
-      padding:0;
-      box-sizing:border-box;
-      scroll-behavior:smooth;
-    }
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/responsive.css">
 
-    body{
-      font-family:'Inter',sans-serif;
-      background:#0f172a;
-      color:#f8fafc;
-      line-height:1.6;
-    }
-
-    a{
-      text-decoration:none;
-      color:inherit;
-    }
-
-    .container{
-      width:90%;
-      max-width:1150px;
-      margin:auto;
-    }
-
-    nav{
-      position:fixed;
-      width:100%;
-      top:0;
-      z-index:1000;
-      background:rgba(15,23,42,0.92);
-      backdrop-filter:blur(10px);
-      border-bottom:1px solid rgba(255,255,255,0.08);
-    }
-
-    .nav-content{
-      display:flex;
-      justify-content:space-between;
-      align-items:center;
-      padding:18px 0;
-    }
-
-    .logo{
-      font-size:1.2rem;
-      font-weight:700;
-      color:#38bdf8;
-    }
-
-    .nav-links{
-      display:flex;
-      gap:24px;
-    }
-
-    .nav-links a{
-      color:#cbd5e1;
-      transition:0.3s;
-      font-weight:500;
-    }
-
-    .nav-links a:hover{
-      color:#38bdf8;
-    }
-
-    .hero{
-      min-height:100vh;
-      display:flex;
-      align-items:center;
-      padding-top:80px;
-      background:
-        radial-gradient(circle at top left,#1e3a8a 0%,transparent 30%),
-        radial-gradient(circle at bottom right,#0ea5e9 0%,transparent 25%);
-    }
-
-    .hero-content{
-      display:grid;
-      grid-template-columns:1.2fr 0.8fr;
-      gap:50px;
-      align-items:center;
-    }
-
-    .hero h1{
-      font-size:4rem;
-      line-height:1.1;
-      margin-bottom:20px;
-    }
-
-    .hero h1 span{
-      color:#38bdf8;
-    }
-
-    .hero p{
-      color:#cbd5e1;
-      font-size:1.1rem;
-      margin-bottom:30px;
-      max-width:650px;
-    }
-
-    .btn-group{
-      display:flex;
-      gap:16px;
-      flex-wrap:wrap;
-    }
-
-    .btn{
-      padding:14px 24px;
-      border-radius:12px;
-      font-weight:600;
-      transition:0.3s;
-      display:inline-block;
-    }
-
-    .primary{
-      background:#38bdf8;
-      color:#0f172a;
-    }
-
-    .primary:hover{
-      transform:translateY(-3px);
-    }
-
-    .secondary{
-      border:1px solid #38bdf8;
-      color:#38bdf8;
-    }
-
-    .secondary:hover{
-      background:#38bdf8;
-      color:#0f172a;
-    }
-
-    .hero-card{
-      background:rgba(255,255,255,0.05);
-      border:1px solid rgba(255,255,255,0.08);
-      padding:30px;
-      border-radius:24px;
-      backdrop-filter:blur(10px);
-    }
-
-    .hero-card h3{
-      margin-bottom:20px;
-      color:#38bdf8;
-    }
-
-    .hero-card ul{
-      list-style:none;
-    }
-
-    .hero-card li{
-      margin-bottom:14px;
-      color:#cbd5e1;
-    }
-
-    section{
-      padding:90px 0;
-    }
-
-    .section-title{
-      font-size:2.2rem;
-      margin-bottom:50px;
-      text-align:center;
-      color:#38bdf8;
-    }
-
-    .grid{
-      display:grid;
-      grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
-      gap:25px;
-    }
-
-    .card{
-      background:rgba(255,255,255,0.04);
-      border:1px solid rgba(255,255,255,0.08);
-      border-radius:20px;
-      padding:28px;
-      transition:0.3s;
-    }
-
-    .card:hover{
-      transform:translateY(-6px);
-      border-color:#38bdf8;
-    }
-
-    .card h3{
-      margin-bottom:12px;
-      color:#f8fafc;
-    }
-
-    .card p{
-      color:#cbd5e1;
-      font-size:0.96rem;
-    }
-
-    .skills{
-      display:flex;
-      flex-wrap:wrap;
-      gap:12px;
-      justify-content:center;
-    }
-
-    .skill{
-      background:#1e293b;
-      color:#38bdf8;
-      padding:10px 18px;
-      border-radius:999px;
-      font-size:0.95rem;
-      border:1px solid rgba(56,189,248,0.2);
-    }
-
-    .timeline{
-      max-width:850px;
-      margin:auto;
-    }
-
-    .timeline-item{
-      padding:25px;
-      border-left:3px solid #38bdf8;
-      margin-bottom:30px;
-      background:rgba(255,255,255,0.03);
-      border-radius:0 16px 16px 0;
-    }
-
-    .timeline-item h3{
-      margin-bottom:8px;
-    }
-
-    .timeline-item span{
-      color:#38bdf8;
-      font-size:0.95rem;
-    }
-
-    footer{
-      padding:50px 0;
-      text-align:center;
-      color:#94a3b8;
-      border-top:1px solid rgba(255,255,255,0.08);
-    }
-
-    @media(max-width:900px){
-
-      .hero-content{
-        grid-template-columns:1fr;
-      }
-
-      .hero h1{
-        font-size:3rem;
-      }
-
-      .nav-links{
-        display:none;
-      }
-    }
-
-  </style>
+  <script type="module" src="js/main.js"></script>
 </head>
-
 <body>
+  <a href="#main-heading" class="skip-link visually-hidden">Skip to main content</a>
 
-  <nav>
-    <div class="container nav-content">
-      <div class="logo">Pranav Alok</div>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="site-brand" href="#home" aria-label="Pranav Alok — Home">
+        <svg class="site-brand__mark" viewBox="0 0 40 40" aria-hidden="true">
+          <rect width="40" height="40" rx="6" fill="#14213d"/>
+          <circle cx="20" cy="20" r="13" fill="none" stroke="#6f97b8" stroke-width="1" stroke-dasharray="2 2"/>
+          <line x1="20" y1="4" x2="20" y2="9" stroke="#c2592b" stroke-width="1.5"/>
+          <text x="20" y="25" text-anchor="middle" fill="#f7f5f0" font-family="Georgia, serif" font-size="13.5" font-weight="600">PA</text>
+        </svg>
+        <span class="site-brand__text">Pranav Alok</span>
+      </a>
 
-      <div class="nav-links">
-        <a href="#about">About</a>
-        <a href="#projects">Projects</a>
-        <a href="#skills">Skills</a>
-        <a href="#experience">Experience</a>
-        <a href="#contact">Contact</a>
-      </div>
-    </div>
-  </nav>
+      <nav class="site-nav" aria-label="Primary">
+        <button
+          class="menu-button"
+          type="button"
+          popovertarget="site-menu"
+          popovertargetaction="toggle"
+          aria-controls="site-menu"
+          aria-expanded="false"
+        >
+          <svg class="menu-button__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+            <line x1="3" y1="7" x2="21" y2="7"/>
+            <line x1="3" y1="12" x2="21" y2="12"/>
+            <line x1="3" y1="17" x2="21" y2="17"/>
+          </svg>
+          <span>Menu</span>
+        </button>
 
-  <section class="hero">
-    <div class="container hero-content">
-
-      <div>
-        <h1>
-          Data Analytics &
-          <span>Sustainability Research</span>
-        </h1>
-
-        <p>
-          B.Sc. student at TISS Mumbai working at the intersection of
-          analytics, sustainability, climate research, and policy-relevant
-          data science. Interested in environmental analytics, spatial data,
-          statistical modelling, and computational social science.
-        </p>
-
-        <div class="btn-group">
-          <a class="btn primary" href="resume.pdf" target="_blank">
-            View CV
-          </a>
-
-          <a class="btn secondary"
-             href="https://github.com/Pranav-Alok"
-             target="_blank">
-             GitHub
-          </a>
-        </div>
-      </div>
-
-      <div class="hero-card">
-        <h3>Quick Overview</h3>
-
-        <ul>
-          <li>📍 Mumbai, India</li>
-          <li>🎓 TISS Mumbai (2023–2027)</li>
-          <li>📊 Analytics & Sustainability Studies</li>
-          <li>🌍 Environmental & Climate Analytics</li>
-          <li>💻 Python | GIS | Statistics | ML</li>
-          <li>📈 Research & Policy Analytics</li>
+        <ul id="site-menu" class="site-menu" popover="auto">
+          <li><a href="#about">About</a></li>
+          <li><a href="#research">Research</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#education">Education</a></li>
+          <li><a href="#achievements">Achievements</a></li>
+          <li><a href="#updates">Updates</a></li>
+          <li>
+            <a class="nav-cv-link" href="resume.pdf" target="_blank" rel="noopener noreferrer">
+              CV (PDF)
+            </a>
+          </li>
         </ul>
-      </div>
-
+      </nav>
     </div>
-  </section>
+  </header>
 
-  <section id="about">
-    <div class="container">
+  <main id="main-content">
+    <!-- 00 / Hero / Home -->
+    <section id="home" class="hero" tabindex="-1">
+      <div class="container">
+        <p id="data-load-notice" class="editorial-note" role="status" hidden></p>
 
-      <h2 class="section-title">About Me</h2>
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <p class="hero-eyebrow">Analytics &amp; Sustainability Studies · TISS Mumbai</p>
+            <h1 id="main-heading" class="hero-title" tabindex="-1">
+              Empirical analytics for <em>climate, production networks</em> &amp; sustainability policy.
+            </h1>
+            <p class="hero-lead">
+              Undergraduate student at Tata Institute of Social Sciences, Mumbai (2023–2027), working at the intersection of environmental analytics, input-output economics, spatial analysis, and applied data science.
+            </p>
 
-      <div class="card">
-        <p>
-          I am an Analytics & Sustainability Studies student at TISS Mumbai
-          focused on combining data science with sustainability and policy
-          analysis. My work includes spatial interpolation of PM2.5,
-          transport analytics, climate risk assessment, and sustainability
-          reporting analysis. I aim to build industry-relevant analytical
-          systems and research-driven solutions for environmental and urban
-          challenges.
+            <div class="btn-group">
+              <a class="btn btn--primary" href="resume.pdf" target="_blank" rel="noopener noreferrer">
+                <svg class="btn__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+                  <polyline points="14 2 14 8 20 8"/>
+                  <line x1="12" y1="18" x2="12" y2="12"/>
+                  <polyline points="9 15 12 18 15 15"/>
+                </svg>
+                <span>View CV</span>
+              </a>
+              <a class="btn btn--secondary" href="https://github.com/Pranav-Alok" target="_blank" rel="noopener noreferrer">
+                <span>GitHub</span>
+              </a>
+              <a class="btn btn--secondary" href="https://www.linkedin.com/in/Pranav-Alok-aa0664338/" target="_blank" rel="noopener noreferrer">
+                <span>LinkedIn</span>
+              </a>
+              <a class="btn btn--ghost" href="#projects">Explore Projects ↓</a>
+            </div>
+
+            <p class="hero-availability">
+              <span class="hero-availability__dot" aria-hidden="true"></span>
+              <span>Draft entries are clearly distinguished from verified outputs while primary evidence links and final details are reviewed.</span>
+            </p>
+          </div>
+
+          <aside class="hero-plate" aria-label="Research profile summary">
+            <div class="hero-plate__header">
+              <span class="hero-plate__fig">FIG. 01</span>
+              <span>Systems &amp; Spatial Profile</span>
+            </div>
+
+            <!-- Decorative inline schematic inspired by topographic contours & input-output networks -->
+            <div class="hero-schematic" aria-hidden="true">
+              <svg viewBox="0 0 360 180" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <!-- Subtle coordinate graticule -->
+                <line x1="0" y1="45" x2="360" y2="45" stroke="#dfd9ce" stroke-width="0.75"/>
+                <line x1="0" y1="90" x2="360" y2="90" stroke="#dfd9ce" stroke-width="0.75"/>
+                <line x1="0" y1="135" x2="360" y2="135" stroke="#dfd9ce" stroke-width="0.75"/>
+                <line x1="72" y1="0" x2="72" y2="180" stroke="#dfd9ce" stroke-width="0.75"/>
+                <line x1="144" y1="0" x2="144" y2="180" stroke="#dfd9ce" stroke-width="0.75"/>
+                <line x1="216" y1="0" x2="216" y2="180" stroke="#dfd9ce" stroke-width="0.75"/>
+                <line x1="288" y1="0" x2="288" y2="180" stroke="#dfd9ce" stroke-width="0.75"/>
+
+                <!-- Topographic contour lines -->
+                <path d="M18 148C58 102 106 112 146 78C188 42 222 68 274 44C308 28 336 38 352 26" stroke="#1f6e6c" stroke-opacity="0.28" stroke-width="1"/>
+                <path d="M10 162C66 122 118 128 164 94C212 58 242 84 294 60C324 46 346 52 358 44" stroke="#1f6e6c" stroke-opacity="0.2" stroke-width="1" stroke-dasharray="3 3"/>
+                <ellipse cx="104" cy="96" rx="46" ry="26" stroke="#2c5e8a" stroke-opacity="0.18" stroke-width="1"/>
+                <ellipse cx="104" cy="96" rx="26" ry="14" stroke="#2c5e8a" stroke-opacity="0.26" stroke-width="1"/>
+
+                <!-- Production network edges -->
+                <line x1="68" y1="126" x2="112" y2="86" stroke="#14213d" stroke-opacity="0.32" stroke-width="1"/>
+                <line x1="112" y1="86" x2="178" y2="108" stroke="#14213d" stroke-opacity="0.32" stroke-width="1"/>
+                <line x1="112" y1="86" x2="196" y2="48" stroke="#2c5e8a" stroke-opacity="0.45" stroke-width="1.15"/>
+                <line x1="178" y1="108" x2="196" y2="48" stroke="#1f6e6c" stroke-opacity="0.4" stroke-width="1"/>
+                <line x1="178" y1="108" x2="262" y2="82" stroke="#14213d" stroke-opacity="0.36" stroke-width="1.15"/>
+                <line x1="196" y1="48" x2="262" y2="82" stroke="#2c5e8a" stroke-opacity="0.4" stroke-width="1"/>
+                <line x1="262" y1="82" x2="308" y2="54" stroke="#c2592b" stroke-opacity="0.45" stroke-width="1"/>
+                <line x1="262" y1="82" x2="304" y2="128" stroke="#14213d" stroke-opacity="0.28" stroke-width="1"/>
+                <line x1="178" y1="108" x2="226" y2="144" stroke="#1f6e6c" stroke-opacity="0.34" stroke-width="1"/>
+                <line x1="226" y1="144" x2="304" y2="128" stroke="#14213d" stroke-opacity="0.22" stroke-width="1"/>
+
+                <!-- Network nodes -->
+                <circle cx="68" cy="126" r="3.2" fill="#14213d"/>
+                <circle cx="112" cy="86" r="5" fill="#2c5e8a"/>
+                <circle cx="112" cy="86" r="9" stroke="#2c5e8a" stroke-opacity="0.25" stroke-width="1"/>
+                <circle cx="178" cy="108" r="4.2" fill="#1f6e6c"/>
+                <circle cx="196" cy="48" r="3.8" fill="#14213d"/>
+                <circle cx="262" cy="82" r="5.5" fill="#c2592b"/>
+                <circle cx="262" cy="82" r="10" stroke="#c2592b" stroke-opacity="0.28" stroke-width="1"/>
+                <circle cx="308" cy="54" r="3.2" fill="#1f6e6c"/>
+                <circle cx="226" cy="144" r="3" fill="#2c5e8a"/>
+                <circle cx="304" cy="128" r="3.2" fill="#14213d"/>
+
+                <!-- Minimal coordinate annotations -->
+                <text x="10" y="16" fill="#526071" font-family="ui-monospace, monospace" font-size="8">SPATIAL / IO-MATRIX</text>
+                <text x="350" y="168" text-anchor="end" fill="#526071" font-family="ui-monospace, monospace" font-size="8">SCHEMATIC · 2023–2027</text>
+              </svg>
+            </div>
+
+            <dl class="hero-dossier">
+              <div class="dossier-row">
+                <dt>Name</dt>
+                <dd>Pranav Alok</dd>
+              </div>
+              <div class="dossier-row">
+                <dt>Programme</dt>
+                <dd>B.Sc. Analytics and Sustainability Studies</dd>
+              </div>
+              <div class="dossier-row">
+                <dt>Institution</dt>
+                <dd>Tata Institute of Social Sciences, Mumbai</dd>
+              </div>
+              <div class="dossier-row">
+                <dt>Cohort</dt>
+                <dd>2023–2027</dd>
+              </div>
+              <div class="dossier-row">
+                <dt>Profiles</dt>
+                <dd>GitHub · LinkedIn · CV (PDF)</dd>
+              </div>
+            </dl>
+          </aside>
+        </div>
+
+        <div class="hero-strip">
+          <p class="hero-strip__label">Core Research Interests</p>
+          <ul id="hero-focus-list" class="focus-list">
+            <li>Climate &amp; Environmental Analytics</li>
+            <li>Input-Output Economics &amp; Production Networks</li>
+            <li>Sustainability Policy Research</li>
+            <li>Spatial Analytics &amp; GIS</li>
+            <li>Statistical Modelling &amp; Applied Data Science</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 01 / About -->
+    <section id="about" class="band band--surface" tabindex="-1">
+      <div class="container section-grid">
+        <div class="section-head">
+          <p class="section-kicker">01 · About</p>
+          <h2>Background &amp; Direction</h2>
+          <p class="section-note">
+            Academic preparation, research orientation, and long-term analytical objectives.
+          </p>
+        </div>
+
+        <div>
+          <p id="about-lead" class="about-lead">
+            My academic training combines quantitative analytics, economics, and sustainability studies to examine how environmental systems, industries, and policy frameworks interact.
+          </p>
+          <p id="about-body" class="about-body">
+            I focus on building transparent, reproducible analytical work grounded in primary data — ranging from geospatial environmental modelling to economic network analysis and sustainability reporting assessment. My goal is to contribute rigorous empirical evidence to research institutions, policy teams, and sustainability-focused organisations.
+          </p>
+          <div id="about-pillars" class="pillars-grid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 / Research -->
+    <section id="research" class="band" tabindex="-1">
+      <div class="container">
+        <div class="section-head section-head--stacked">
+          <p class="section-kicker">02 · Research</p>
+          <h2>Research Themes &amp; Methodologies</h2>
+          <p class="section-note">
+            Ongoing areas of academic interest and analytical methods across environmental systems, economic networks, and quantitative policy research. These themes represent inquiry directions rather than completed publications.
+          </p>
+        </div>
+
+        <div class="subsection-heading">
+          <h3>Research Themes (Interests)</h3>
+          <span class="subsection-heading__meta">5 Inquiry Areas</span>
+        </div>
+        <div id="research-themes-grid" class="themes-grid" aria-live="polite"></div>
+
+        <div class="subsection-heading">
+          <h3>Verified Research Outputs &amp; Publications</h3>
+          <span class="subsection-heading__meta">Completed Outputs Only</span>
+        </div>
+        <div id="publications-container"></div>
+      </div>
+    </section>
+
+    <!-- 03 / Projects -->
+    <section id="projects" class="band band--subtle" tabindex="-1">
+      <div class="container">
+        <div class="section-head section-head--stacked">
+          <p class="section-kicker">03 · Projects &amp; Research</p>
+          <h2>Projects &amp; Research Portfolio</h2>
+          <p class="section-note">
+            Organised across Climate &amp; Environmental Analytics, Economics &amp; Production Networks, and Spatial &amp; Applied Data Analytics. Draft entries awaiting verification or employer clearance remain unpublished.
+          </p>
+        </div>
+
+        <div class="projects-toolbar">
+          <div id="projects-filter-group" class="filter-group" role="group" aria-label="Filter projects by category"></div>
+          <div class="projects-toolbar__meta">
+            <p id="projects-count" class="projects-count" aria-live="polite"></p>
+            <ul class="status-legend" aria-label="Project status key">
+              <li><span class="status-dot status-dot--completed" aria-hidden="true"></span>Completed</li>
+              <li><span class="status-dot status-dot--ongoing" aria-hidden="true"></span>Ongoing</li>
+              <li><span class="status-dot status-dot--exploratory" aria-hidden="true"></span>Exploratory</li>
+              <li><span class="status-dot status-dot--draft" aria-hidden="true"></span>Draft / Verification required</li>
+            </ul>
+          </div>
+        </div>
+
+        <div id="projects-featured" class="projects-featured"></div>
+        <div id="projects-grid" class="projects-grid"></div>
+
+        <p class="editorial-note">
+          <strong>Evidence &amp; accuracy policy:</strong> Published entries reflect only scope documented in the repository or CV (<code>resume.pdf</code>). Unverified metrics, findings, URLs, and deliverables are withheld until primary artefacts are linked. Illustrative diagrams show methodological concepts only—never fabricated results.
         </p>
       </div>
+    </section>
 
-    </div>
-  </section>
-
-  <section id="projects">
-    <div class="container">
-
-      <h2 class="section-title">Projects</h2>
-
-      <div class="grid">
-
-        <div class="card">
-          <h3>PM2.5 Spatial Mapper</h3>
-          <p>
-            Built a regional air pollution analysis framework using PM2.5
-            observations from 100+ monitoring stations across North India.
-            Applied IDW, Kriging, and Thin Plate Spline interpolation with
-            RMSE/MAE-based evaluation.
+    <!-- 04 / Experience -->
+    <section id="experience" class="band band--surface" tabindex="-1">
+      <div class="container section-grid">
+        <div class="section-head">
+          <p class="section-kicker">04 · Experience</p>
+          <h2>Internships &amp; Fieldwork</h2>
+          <p class="section-note">
+            Applied research, field studies, and cleared professional experience. Confidential or unconfirmed entries remain unpublished.
           </p>
         </div>
 
-        <div class="card">
-          <h3>Kochi Transport Analytics Dashboard</h3>
-          <p>
-            Developed an analytical dashboard for Kochi Municipal Corporation
-            using multimodal transport datasets to generate insights on
-            connectivity, usage, and urban mobility performance.
-          </p>
-        </div>
-
-        <div class="card">
-          <h3>BRSR Sustainability Analytics</h3>
-          <p>
-            Conducted comparative analysis of Indian steel companies using
-            BRSR sustainability disclosures and materiality-based indicators
-            to assess transition preparedness.
-          </p>
-        </div>
-
-        <div class="card">
-          <h3>Climate Risk Assessment</h3>
-          <p>
-            Used NetCDF climate datasets to study rainfall variability,
-            drought indicators, and flood risks through temporal aggregation
-            and statistical threshold analysis.
-          </p>
-        </div>
-
+        <div id="experience-container"></div>
       </div>
+    </section>
 
-    </div>
-  </section>
-
-  <section id="skills">
-    <div class="container">
-
-      <h2 class="section-title">Skills</h2>
-
-      <div class="skills">
-
-        <div class="skill">Python</div>
-        <div class="skill">NumPy</div>
-        <div class="skill">pandas</div>
-        <div class="skill">matplotlib</div>
-        <div class="skill">scikit-learn</div>
-        <div class="skill">R Programming</div>
-        <div class="skill">PostgreSQL</div>
-        <div class="skill">Git & GitHub</div>
-        <div class="skill">Spatial Analysis</div>
-        <div class="skill">Kriging</div>
-        <div class="skill">IDW</div>
-        <div class="skill">Machine Learning</div>
-        <div class="skill">Statistical Modelling</div>
-        <div class="skill">Climate Analytics</div>
-
-      </div>
-
-    </div>
-  </section>
-
-  <section id="experience">
-    <div class="container">
-
-      <h2 class="section-title">Education & Experience</h2>
-
-      <div class="timeline">
-
-        <div class="timeline-item">
-          <h3>TISS Mumbai</h3>
-          <span>B.Sc. Analytics & Sustainability Studies | 2023 – 2027</span>
-
-          <p>
-            CGPA: 8.4 / 10 <br>
-            Coursework includes Probability Theory, Statistical Inference,
-            Linear Algebra, Optimization, Spatial Analysis, Environmental
-            Economics, and Applied Machine Learning.
+    <!-- 05 / Education & Skills -->
+    <section id="education" class="band" tabindex="-1">
+      <div class="container section-grid">
+        <div class="section-head">
+          <p class="section-kicker">05 · Education &amp; Skills</p>
+          <h2>Academic Training &amp; Capabilities</h2>
+          <p class="section-note">
+            Formal degree record and technical capabilities organised by analytical workflow.
           </p>
         </div>
 
-        <div class="timeline-item">
-          <h3>Field & Applied Research</h3>
-          <span>Environmental & Urban Analytics</span>
+        <div>
+          <div id="education-container"></div>
 
-          <p>
-            Conducted field-based research in Maharashtra and Kochi,
-            translating qualitative observations into structured analytical
-            insights supported by quantitative analysis.
+          <div class="skills-wrapper">
+            <div class="subsection-heading">
+              <h3>Technical &amp; Analytical Capabilities</h3>
+              <span class="subsection-heading__meta">Grouped by workflow</span>
+            </div>
+            <div id="skills-grid" class="skills-grid"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 06 / Achievements -->
+    <section id="achievements" class="band band--subtle" tabindex="-1">
+      <div class="container section-grid">
+        <div class="section-head">
+          <p class="section-kicker">06 · Achievements</p>
+          <h2>Awards &amp; Milestones</h2>
+          <p class="section-note">
+            Scholarships, honours, certifications, and academic or professional milestones verified with supporting links.
           </p>
         </div>
 
+        <div id="achievements-container"></div>
       </div>
+    </section>
 
-    </div>
-  </section>
+    <!-- 07 / Updates -->
+    <section id="updates" class="band band--surface" tabindex="-1">
+      <div class="container section-grid">
+        <div class="section-head">
+          <p class="section-kicker">07 · Updates</p>
+          <h2>Academic &amp; Professional Updates</h2>
+          <p class="section-note">
+            Chronological record reserved for verified academic, research, and professional milestones.
+          </p>
+        </div>
 
-  <section id="contact">
+        <div id="updates-container"></div>
+      </div>
+    </section>
+  </main>
+
+  <dialog id="project-dialog" class="project-dialog" aria-labelledby="project-dialog-title" closedby="any">
+    <div id="project-dialog-content" class="project-dialog__inner"></div>
+  </dialog>
+
+  <footer id="contact" class="site-footer">
     <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand-col">
+          <p class="footer-kicker">Contact &amp; Correspondence</p>
+          <h2 class="footer-heading">Pranav Alok</h2>
+          <p class="footer-summary">
+            B.Sc. Analytics and Sustainability Studies, Tata Institute of Social Sciences, Mumbai (2023–2027). Reach out regarding research collaborations, sustainability analytics, or policy projects.
+          </p>
+          <a class="footer-email" href="mailto:pranavalok108@gmail.com">pranavalok108@gmail.com</a>
+        </div>
 
-      <h2 class="section-title">Contact</h2>
+        <div>
+          <h3 class="footer-col__title">Sections</h3>
+          <ul class="footer-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#research">Research</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#education">Education &amp; Skills</a></li>
+            <li><a href="#achievements">Achievements</a></li>
+            <li><a href="#updates">Updates</a></li>
+          </ul>
+        </div>
 
-      <div class="card" style="text-align:center;">
-        <p>Email: pranavalok108@gmail.com</p>
-
-        <br>
-
-        <div class="btn-group" style="justify-content:center;">
-          <a class="btn primary"
-             href="https://github.com/"
-             target="_blank">
-             GitHub
-          </a>
-
-          <a class="btn secondary"
-             href="https://linkedin.com/"
-             target="_blank">
-             LinkedIn
-          </a>
+        <div>
+          <h3 class="footer-col__title">Links &amp; Profiles</h3>
+          <ul class="footer-links">
+            <li><a href="resume.pdf" target="_blank" rel="noopener noreferrer">Curriculum Vitae (PDF) ↗</a></li>
+            <li><a href="https://github.com/Pranav-Alok" target="_blank" rel="noopener noreferrer">GitHub (@Pranav-Alok) ↗</a></li>
+            <li><a href="https://www.linkedin.com/in/Pranav-Alok-aa0664338/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></li>
+          </ul>
         </div>
       </div>
 
-    </div>
-  </section>
-
-  <footer>
-    <div class="container">
-      <p>
-        © 2026 Pranav Alok — Built with HTML & CSS
-      </p>
+      <div class="footer-bottom">
+        <p>© <span id="footer-year">2026</span> Pranav Alok · Built with vanilla HTML, CSS &amp; JavaScript. Content structured via JSON.</p>
+        <p><a href="#home">Back to top ↑</a></p>
+      </div>
     </div>
   </footer>
-
 </body>
 </html>

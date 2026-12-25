@@ -1,0 +1,43 @@
+{
+  "_meta": {
+    "description": "Research themes and inquiry directions. These represent ongoing interests and methodologies, not completed publications.",
+    "lastUpdated": "2026-12-25"
+  },
+  "themes": [
+    {
+      "id": "climate-environment",
+      "index": "01",
+      "title": "Climate & Environmental Analytics",
+      "summary": "Quantitative analysis of environmental datasets, climate variability, air quality patterns, and indicator-based risk assessment.",
+      "methods": ["Time-series aggregation", "Threshold analysis", "Environmental indicators"]
+    },
+    {
+      "id": "io-networks",
+      "index": "02",
+      "title": "Input-Output Economics & Production Networks",
+      "summary": "Examining inter-sectoral linkages, supply-chain dependencies, and economic-environmental footprints across production systems.",
+      "methods": ["Input-output modelling", "Network analysis", "Sectoral accounting"]
+    },
+    {
+      "id": "sustainability-policy",
+      "index": "03",
+      "title": "Sustainability Policy Research",
+      "summary": "Evaluating regulatory frameworks, corporate sustainability disclosures, and policy instruments supporting low-carbon transitions.",
+      "methods": ["Policy evaluation", "Disclosure analysis", "Materiality mapping"]
+    },
+    {
+      "id": "spatial-gis",
+      "index": "04",
+      "title": "Spatial Analytics & GIS",
+      "summary": "Applying spatial interpolation, geographic mapping, and regional diagnostics to study urban mobility, pollution, and resource distribution.",
+      "methods": ["Spatial interpolation", "Kriging & IDW", "Geospatial mapping"]
+    },
+    {
+      "id": "stat-modelling",
+      "index": "05",
+      "title": "Statistical Modelling & Applied Data Science",
+      "summary": "Using statistical inference, reproducible workflows, and machine learning methods to extract robust insights from structured and unstructured data.",
+      "methods": ["Statistical inference", "Predictive modelling", "Cross-validation"]
+    }
+  ]
+}

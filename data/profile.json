@@ -1,0 +1,66 @@
+{
+  "_meta": {
+    "description": "Core profile, academic affiliation, links, and editorial copy for Pranav Alok's portfolio.",
+    "lastUpdated": "2026-12-25",
+    "verificationPending": [
+      "Confirm whether email address pranavalok108@gmail.com should remain publicly listed.",
+      "Confirm whether personal location (e.g., Mumbai, India) should be displayed separately from institution.",
+      "Confirm final hero tagline and bio wording."
+    ]
+  },
+  "name": "Pranav Alok",
+  "monogram": "PA",
+  "programme": "B.Sc. Analytics and Sustainability Studies",
+  "institution": "Tata Institute of Social Sciences, Mumbai",
+  "studyPeriod": "2023–2027",
+  "roleHeadline": "Quantitative Research & Sustainability Analytics",
+  "heroTitle": "Empirical analytics for climate, production networks & sustainability policy.",
+  "heroSummary": "Undergraduate researcher in Analytics and Sustainability Studies at TISS Mumbai (2023–2027), working at the intersection of environmental analytics, input-output economics, spatial analysis, and applied data science.",
+  "availabilityNote": "Open to research collaborations, policy-analytics internships, and empirical sustainability projects.",
+  "location": {
+    "display": null,
+    "verified": false,
+    "note": "Pending confirmation before publishing residential/city location separately from TISS Mumbai."
+  },
+  "contact": {
+    "email": "pranavalok108@gmail.com",
+    "emailVerified": false,
+    "emailNote": "Carried over from existing index.html; confirm before public launch.",
+    "cvPath": "resume.pdf",
+    "github": "https://github.com/Pranav-Alok",
+    "linkedin": "https://www.linkedin.com/in/Pranav-Alok-aa0664338/"
+  },
+  "about": {
+    "lead": "My academic training combines quantitative analytics, economics, and sustainability studies to examine how environmental systems, industries, and policy frameworks interact.",
+    "body": "I focus on building transparent, reproducible analytical work grounded in primary data — ranging from geospatial environmental modelling to economic network analysis and sustainability reporting assessment. My goal is to contribute rigorous empirical evidence to research institutions, policy teams, and sustainability-focused organisations.",
+    "pillars": [
+      {
+        "label": "Academic Training",
+        "title": "Analytics & Sustainability",
+        "text": "Undergraduate degree at Tata Institute of Social Sciences, Mumbai (2023–2027), integrating statistics, economics, and environmental systems."
+      },
+      {
+        "label": "Research Focus",
+        "title": "Systems, Space & Policy",
+        "text": "Interested in climate analytics, input-output production networks, GIS-based spatial methods, and evidence-based sustainability policy."
+      },
+      {
+        "label": "Objective",
+        "title": "Credible Applied Work",
+        "text": "Developing clear, methodologically sound analyses that bridge academic research standards and decision-ready consultancy outputs."
+      }
+    ]
+  },
+  "focusAreas": [
+    "Climate & Environmental Analytics",
+    "Input-Output Economics & Production Networks",
+    "Sustainability Policy Research",
+    "Spatial Analytics & GIS",
+    "Statistical Modelling & Applied Data Science"
+  ],
+  "site": {
+    "title": "Pranav Alok — Research & Analytics Portfolio",
+    "description": "Personal research and professional portfolio of Pranav Alok, B.Sc. Analytics and Sustainability Studies at Tata Institute of Social Sciences, Mumbai (2023–2027).",
+    "canonicalUrl": "https://pranav-alok.github.io/"
+  }
+}

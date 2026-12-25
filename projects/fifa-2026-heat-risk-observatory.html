@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FIFA 2026 Heat Risk Observatory — Case Study | Pranav Alok</title>
+  <meta name="description" content="Case study and live interactive embed for the FIFA 2026 Heat Risk Observatory: collaborative climate-risk dashboard built with WBGT analysis (ERA5, NASA POWER, Liljegren model, ACGIH thresholds).">
+  <meta name="author" content="Pranav Alok">
+  <meta name="theme-color" content="#f7f5f0">
+
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="FIFA 2026 Heat Risk Observatory — Case Study">
+  <meta property="og:description" content="Explore the live interactive observatory, documented methodology, individual contributions, and source repository.">
+  <meta name="twitter:card" content="summary">
+
+  <link rel="icon" type="image/svg+xml" href="../assets/images/favicon.svg">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="../css/main.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+  <link rel="stylesheet" href="../css/case-study.css">
+</head>
+<body>
+  <a href="#case-study-title" class="skip-link visually-hidden">Skip to case study content</a>
+
+  <header class="site-header is-wide cs-header">
+    <div class="container header-inner">
+      <a class="site-brand" href="../index.html" aria-label="Pranav Alok — Back to Portfolio">
+        <svg class="site-brand__mark" viewBox="0 0 40 40" aria-hidden="true">
+          <rect width="40" height="40" rx="6" fill="#14213d"/>
+          <circle cx="20" cy="20" r="13" fill="none" stroke="#6f97b8" stroke-width="1" stroke-dasharray="2 2"/>
+          <line x1="20" y1="4" x2="20" y2="9" stroke="#c2592b" stroke-width="1.5"/>
+          <text x="20" y="25" text-anchor="middle" fill="#f7f5f0" font-family="Georgia, serif" font-size="13.5" font-weight="600">PA</text>
+        </svg>
+        <span class="site-brand__text">Pranav Alok</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Case study navigation">
+        <ul class="site-menu">
+          <li><a href="../index.html#projects">← Back to Projects</a></li>
+          <li>
+            <a class="nav-cv-link" href="../resume.pdf" target="_blank" rel="noopener noreferrer">
+              CV (PDF)
+            </a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="cs-hero">
+      <div class="container">
+        <a class="cs-breadcrumb" href="../index.html#projects">← Projects &amp; Research Portfolio / Case Study</a>
+
+        <div class="cs-hero__grid">
+          <div>
+            <div class="cs-hero__meta">
+              <span class="project-card__category">Climate &amp; Environmental Analytics</span>
+              <span class="status-badge status-badge--draft">Draft / Verification required</span>
+            </div>
+
+            <h1 id="case-study-title" class="cs-hero__title" tabindex="-1">
+              FIFA 2026 Heat Risk Observatory
+            </h1>
+
+            <p class="cs-hero__lead">
+              An interactive climate-risk observatory built as a collaborative project to examine historical heat exposure conditions across FIFA 2026 host venues using WBGT analysis, geospatial visualization, surface-based scenarios, and construction-period exposure assessment.
+            </p>
+
+            <div class="btn-group">
+              <a class="btn btn--primary" href="https://fifa2k26-heatstress-equidemxtiss.netlify.app/" target="_blank" rel="noopener noreferrer">
+                <span>View Live Dashboard ↗</span>
+              </a>
+              <a class="btn btn--secondary" href="https://github.com/Pranav-Alok/Fifa_2026_Heat_Risk_observatory" target="_blank" rel="noopener noreferrer">
+                <span>View GitHub Repository ↗</span>
+              </a>
+            </div>
+
+            <nav class="cs-nav-pills" aria-label="Case study quick links">
+              <a class="cs-nav-pill" href="#live-observatory">Explore Live Embed ↓</a>
+              <a class="cs-nav-pill" href="#methodology">Explore Methodology ↓</a>
+              <a class="cs-nav-pill" href="#contributions">My Role &amp; Contributions ↓</a>
+              <a class="cs-nav-pill" href="#background">View Project Details ↓</a>
+            </nav>
+          </div>
+
+          <aside class="cs-meta-card" aria-label="Project metadata">
+            <dl>
+              <div class="cs-meta-row">
+                <dt>Category</dt>
+                <dd>Climate &amp; Environmental Analytics</dd>
+              </div>
+              <div class="cs-meta-row">
+                <dt>Project Type</dt>
+                <dd>Collaborative analytical project</dd>
+              </div>
+              <div class="cs-meta-row">
+                <dt>Status</dt>
+                <dd>Draft / Verification required</dd>
+              </div>
+              <div class="cs-meta-row">
+                <dt>Displayed Analysis Period</dt>
+                <dd>1 January 2024 – 28 May 2026</dd>
+              </div>
+              <div class="cs-meta-row">
+                <dt>WBGT Framework</dt>
+                <dd>Liljegren model · ACGIH thresholds</dd>
+              </div>
+              <div class="cs-meta-row">
+                <dt>Branding &amp; Findings</dt>
+                <dd>Text-only attribution; disputed numbers withheld</dd>
+              </div>
+            </dl>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Prominent Full-Width Live Dashboard Embed -->
+    <section id="live-observatory" class="cs-embed-band" aria-labelledby="live-observatory-heading">
+      <div class="container">
+        <div class="cs-embed-head">
+          <div>
+            <p class="section-kicker">Interactive Deployment</p>
+            <h2 id="live-observatory-heading">Explore the Live Observatory</h2>
+            <p>
+              Interact directly with the deployed Netlify application—maps, country and facility filters, monthly/hourly profiles, surface scenarios, and ACGIH controls—or open it in its own tab.
+            </p>
+          </div>
+          <a class="btn btn--primary" href="https://fifa2k26-heatstress-equidemxtiss.netlify.app/" target="_blank" rel="noopener noreferrer">
+            <span>Open Full Dashboard ↗</span>
+          </a>
+        </div>
+
+        <div class="cs-embed-shell">
+          <div class="cs-embed-bar">
+            <div class="cs-embed-bar__info">
+              <span class="cs-embed-bar__dot" aria-hidden="true"></span>
+              <span class="cs-embed-bar__url">https://fifa2k26-heatstress-equidemxtiss.netlify.app/</span>
+            </div>
+            <a class="btn btn--secondary btn--sm" href="https://fifa2k26-heatstress-equidemxtiss.netlify.app/" target="_blank" rel="noopener noreferrer">
+              Open in New Tab ↗
+            </a>
+          </div>
+
+          <iframe
+            class="cs-embed-iframe"
+            src="https://fifa2k26-heatstress-equidemxtiss.netlify.app/"
+            title="FIFA 2026 Heat Risk Observatory — interactive live climate-risk dashboard"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+          ></iframe>
+        </div>
+
+        <div class="cs-embed-note">
+          <span>
+            The external dashboard retains its original collaborative branding. If your browser blocks embedded frames or the host is temporarily unavailable, use the external link to view it separately.
+          </span>
+          <a href="https://fifa2k26-heatstress-equidemxtiss.netlify.app/" target="_blank" rel="noopener noreferrer">
+            Open Full Dashboard ↗
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="cs-body">
+      <div class="container cs-layout">
+        <aside class="cs-toc" aria-label="Table of contents">
+          <p class="cs-toc__title">Contents</p>
+          <ol>
+            <li><a href="#live-observatory">Live Observatory</a></li>
+            <li><a href="#contributions">01 · My Role &amp; Contributions</a></li>
+            <li><a href="#background">02 · Project Background</a></li>
+            <li><a href="#problem">03 · Research Problem</a></li>
+            <li><a href="#objectives">04 · Research Objectives</a></li>
+            <li><a href="#methodology">05 · Data &amp; Methodology</a></li>
+            <li><a href="#architecture">06 · Dashboard Architecture</a></li>
+            <li><a href="#features">07 · Features &amp; Visualizations</a></li>
+            <li><a href="#technologies">08 · Technologies</a></li>
+            <li><a href="#limitations">09 · Limitations &amp; Notes</a></li>
+            <li><a href="#repository">10 · Links &amp; Repository</a></li>
+          </ol>
+        </aside>
+
+        <article class="cs-content">
+          <section id="contributions" class="cs-section">
+            <p class="cs-section__kicker">01 · My Role &amp; Contributions</p>
+            <h2>Individual Contributions vs. Collaborative Scope</h2>
+            <p>
+              The FIFA 2026 Heat Risk Observatory is a collaborative project. The summary below distinguishes my documented individual responsibilities from the broader collaborative effort without claiming sole ownership or implying institutional endorsement.
+            </p>
+
+            <div class="cs-role-grid">
+              <div class="cs-role-card">
+                <p class="cs-role-card__label">My Individual Contributions</p>
+                <ul>
+                  <li>Climate-data acquisition and preparation.</li>
+                  <li>Significant analytical work.</li>
+                  <li>Analytical data structuring and integration.</li>
+                  <li>Substantial dashboard development and implementation.</li>
+                </ul>
+              </div>
+              <div class="cs-role-card cs-role-card--collab">
+                <p class="cs-role-card__label">Collaboration &amp; Branding Attribution</p>
+                <p>
+                  This observatory was produced within a collaborative context. The external live deployment retains its original branding and has not been altered. No third-party institutional logos are reproduced on this personal portfolio pending permission confirmation, and this page does not claim institutional endorsement.
+                </p>
+              </div>
+            </div>
+          </section>
+
+          <section id="background" class="cs-section">
+            <p class="cs-section__kicker">02 · Project Background</p>
+            <h2>Context &amp; Scope</h2>
+            <p>
+              Large outdoor sporting events expose athletes, officials, spectators, and venue construction crews to geographically varied thermal conditions. The FIFA 2026 Heat Risk Observatory was built as an interactive web-based analytical tool to inspect historical heat exposure across host stadiums and associated training facilities.
+            </p>
+            <p>
+              Rather than presenting static summary charts, the application brings together venue-level mapping, monthly and hourly profiles, surface-type comparisons, and occupational threshold settings in a single client-side observatory.
+            </p>
+          </section>
+
+          <section id="problem" class="cs-section">
+            <p class="cs-section__kicker">03 · Research Problem</p>
+            <h2>Examining Multi-Dimensional Heat Exposure</h2>
+            <p>
+              Evaluating heat risk across dispersed outdoor venues requires moving beyond ambient air temperature alone. Exposure differs by humidity, solar radiation, wind, ground-surface characteristics (grass or field turf versus concrete), time of day, and the physical intensity of work performed.
+            </p>
+            <p>
+              The core challenge addressed by this application is structuring multi-source meteorological heat-stress indicators into an interpretable, transparent interface that supports venue-level inspection without obscuring underlying methodological assumptions.
+            </p>
+          </section>
+
+          <section id="objectives" class="cs-section">
+            <p class="cs-section__kicker">04 · Research Objectives</p>
+            <h2>Analytical &amp; Application Goals</h2>
+            <ul class="cs-list">
+              <li>Provide interactive geospatial mapping across host stadiums and training facilities with country and facility-type filters.</li>
+              <li>Enable stadium-level exploration of historical heat exposure via monthly and hourly profiles as well as extreme-event inspection.</li>
+              <li>Compare grass/field-turf and concrete surface scenarios alongside construction-period exposure assessment.</li>
+              <li>Integrate configurable occupational workload and work-rest thresholds based on ACGIH guidance.</li>
+              <li>Support downstream review through structured CSV and PDF report export directly from the dashboard.</li>
+            </ul>
+          </section>
+
+          <section id="methodology" class="cs-section">
+            <p class="cs-section__kicker">05 · Data &amp; Methodology</p>
+            <h2>Documented Analytical Framework</h2>
+            <p>
+              Based on the reviewed repository structure and documentation, the observatory identifies the following climate data sources, physical heat-stress model, occupational framework, and displayed temporal window.
+            </p>
+
+            <div class="cs-spec-grid">
+              <div class="cs-spec-card">
+                <p class="cs-spec-card__label">Identified Data Sources</p>
+                <p class="cs-spec-card__value">ERA5 &amp; NASA POWER</p>
+                <p>Reanalysis and agro-climatological data sources documented for meteorological inputs.</p>
+              </div>
+              <div class="cs-spec-card">
+                <p class="cs-spec-card__label">Heat-Stress Model</p>
+                <p class="cs-spec-card__value">Liljegren WBGT Model</p>
+                <p>Wet Bulb Globe Temperature (WBGT) formulation identified for modelling thermal stress.</p>
+              </div>
+              <div class="cs-spec-card">
+                <p class="cs-spec-card__label">Threshold Standard</p>
+                <p class="cs-spec-card__value">ACGIH Guidance</p>
+                <p>Workload and work-rest regime thresholds implemented as configurable dashboard controls.</p>
+              </div>
+              <div class="cs-spec-card">
+                <p class="cs-spec-card__label">Displayed Hourly Window</p>
+                <p class="cs-spec-card__value">1 Jan 2024 – 28 May 2026</p>
+                <p>Hourly analysis window displayed in the interface; relationship to longer baseline references requires clarification.</p>
+              </div>
+            </div>
+          </section>
+
+          <section id="architecture" class="cs-section">
+            <p class="cs-section__kicker">06 · Dashboard Architecture</p>
+            <h2>Client-Side Pipeline &amp; Repository Boundary</h2>
+            <p>
+              The source repository houses the frontend application and pre-aggregated TypeScript data modules. Raw climate downloads and preprocessing/WBGT computation scripts sit outside the current repository and are marked distinctly below.
+            </p>
+
+            <figure class="cs-figure">
+              <div class="cs-figure__bar">
+                <span class="cs-figure__fig">FIG. 02 · ARCHITECTURE SCHEMATIC</span>
+                <span>Dashed outline = Outside repository</span>
+              </div>
+              <div class="cs-figure__body">
+                <svg viewBox="0 0 760 210" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Architecture diagram showing external ERA5 and NASA POWER data and Liljegren WBGT processing feeding TypeScript summary modules in the repository, React dashboard views, and CSV/PDF export.">
+                  <rect x="12" y="20" width="236" height="170" rx="6" fill="#f7eae3" fill-opacity="0.45" stroke="#c2592b" stroke-width="1.25" stroke-dasharray="5 4"/>
+                  <text x="24" y="39" fill="#9e4017" font-family="ui-monospace, monospace" font-size="9" font-weight="600">OUTSIDE REPOSITORY</text>
+
+                  <rect x="26" y="54" width="208" height="48" rx="4" fill="#ffffff" stroke="#c7bfb0"/>
+                  <text x="130" y="75" text-anchor="middle" fill="#14213d" font-family="IBM Plex Sans, sans-serif" font-size="11.5" font-weight="600">ERA5 &amp; NASA POWER</text>
+                  <text x="130" y="91" text-anchor="middle" fill="#526071" font-family="ui-monospace, monospace" font-size="8.5">Raw climate datasets</text>
+
+                  <rect x="26" y="122" width="208" height="52" rx="4" fill="#ffffff" stroke="#c7bfb0"/>
+                  <text x="130" y="144" text-anchor="middle" fill="#14213d" font-family="IBM Plex Sans, sans-serif" font-size="11.5" font-weight="600">Liljegren WBGT Processing</text>
+                  <text x="130" y="160" text-anchor="middle" fill="#526071" font-family="ui-monospace, monospace" font-size="8.5">Extraction &amp; aggregation scripts</text>
+
+                  <line x1="130" y1="102" x2="130" y2="122" stroke="#9e4017" stroke-width="1.25"/>
+                  <polygon points="126,117 134,117 130,123" fill="#9e4017"/>
+
+                  <line x1="234" y1="148" x2="278" y2="105" stroke="#14213d" stroke-width="1.25" stroke-dasharray="3 3"/>
+                  <polygon points="272,104 279,104 278,111" fill="#14213d"/>
+
+                  <rect x="276" y="20" width="472" height="170" rx="6" fill="#ffffff" stroke="#2c5e8a" stroke-width="1.25"/>
+                  <text x="290" y="39" fill="#25537c" font-family="ui-monospace, monospace" font-size="9" font-weight="600">IN REPOSITORY · REACT / TYPESCRIPT / VITE</text>
+
+                  <rect x="294" y="64" width="132" height="84" rx="4" fill="#efece5" stroke="#c7bfb0"/>
+                  <text x="360" y="92" text-anchor="middle" fill="#14213d" font-family="IBM Plex Sans, sans-serif" font-size="11" font-weight="600">TS Data Modules</text>
+                  <text x="360" y="109" text-anchor="middle" fill="#526071" font-family="ui-monospace, monospace" font-size="8.2">data.ts</text>
+                  <text x="360" y="122" text-anchor="middle" fill="#526071" font-family="ui-monospace, monospace" font-size="8.2">pitch_summary.ts</text>
+                  <text x="360" y="135" text-anchor="middle" fill="#526071" font-family="ui-monospace, monospace" font-size="8.2">concrete_summary.ts</text>
+
+                  <line x1="426" y1="106" x2="452" y2="106" stroke="#14213d" stroke-width="1.25"/>
+                  <polygon points="447,102 447,110 453,106" fill="#14213d"/>
+
+                  <rect x="454" y="54" width="142" height="104" rx="4" fill="#e5edf4" stroke="#2c5e8a"/>
+                  <text x="525" y="79" text-anchor="middle" fill="#14213d" font-family="IBM Plex Sans, sans-serif" font-size="11" font-weight="600">Observatory UI</text>
+                  <text x="525" y="97" text-anchor="middle" fill="#334155" font-family="ui-monospace, monospace" font-size="8.2">Maps &amp; Filters</text>
+                  <text x="525" y="111" text-anchor="middle" fill="#334155" font-family="ui-monospace, monospace" font-size="8.2">Monthly/Hourly Charts</text>
+                  <text x="525" y="125" text-anchor="middle" fill="#334155" font-family="ui-monospace, monospace" font-size="8.2">Surface Scenarios</text>
+                  <text x="525" y="139" text-anchor="middle" fill="#334155" font-family="ui-monospace, monospace" font-size="8.2">ACGIH Controls</text>
+
+                  <line x1="596" y1="106" x2="622" y2="106" stroke="#1f6e6c" stroke-width="1.25"/>
+                  <polygon points="617,102 617,110 623,106" fill="#1f6e6c"/>
+
+                  <rect x="624" y="68" width="108" height="76" rx="4" fill="#e3efee" stroke="#1f6e6c"/>
+                  <text x="678" y="95" text-anchor="middle" fill="#14213d" font-family="IBM Plex Sans, sans-serif" font-size="11" font-weight="600">Exports</text>
+                  <text x="678" y="114" text-anchor="middle" fill="#1b605e" font-family="ui-monospace, monospace" font-size="8.5">CSV Reports</text>
+                  <text x="678" y="128" text-anchor="middle" fill="#1b605e" font-family="ui-monospace, monospace" font-size="8.5">PDF (jsPDF)</text>
+                </svg>
+              </div>
+              <figcaption>
+                System schematic reflecting reviewed repository structure. Data reconciliation across <code>data.ts</code>, <code>pitch_summary.ts</code>, and <code>concrete_summary.ts</code> is pending; see verification notes below.
+              </figcaption>
+            </figure>
+          </section>
+
+          <section id="features" class="cs-section">
+            <p class="cs-section__kicker">07 · Features &amp; Visualizations</p>
+            <h2>Verified Application Capabilities</h2>
+            <p>
+              The following capabilities are implemented in the repository's interactive dashboard interface:
+            </p>
+            <ul class="cs-features-grid">
+              <li class="cs-feature-card">
+                <span class="cs-feature-card__num">01</span>
+                <h3 class="cs-feature-card__title">Venue &amp; Facility Mapping</h3>
+                <p>Interactive mapping of stadiums and training facilities.</p>
+              </li>
+              <li class="cs-feature-card">
+                <span class="cs-feature-card__num">02</span>
+                <h3 class="cs-feature-card__title">Country &amp; Type Filtering</h3>
+                <p>Filter views by host country and facility classification.</p>
+              </li>
+              <li class="cs-feature-card">
+                <span class="cs-feature-card__num">03</span>
+                <h3 class="cs-feature-card__title">Stadium-Level Analysis</h3>
+                <p>Dedicated inspection views for individual host venues.</p>
+              </li>
+              <li class="cs-feature-card">
+                <span class="cs-feature-card__num">04</span>
+                <h3 class="cs-feature-card__title">Monthly &amp; Hourly Profiles</h3>
+                <p>Temporal heat-exposure visualisations across seasons and hours.</p>
+              </li>
+              <li class="cs-feature-card">
+                <span class="cs-feature-card__num">05</span>
+                <h3 class="cs-feature-card__title">Surface Scenarios</h3>
+                <p>Grass/field-turf versus concrete scenario comparisons.</p>
+              </li>
+              <li class="cs-feature-card">
+                <span class="cs-feature-card__num">06</span>
+                <h3 class="cs-feature-card__title">Construction-Period Views</h3>
+                <p>Exposure assessment oriented around venue construction periods.</p>
+              </li>
+              <li class="cs-feature-card">
+                <span class="cs-feature-card__num">07</span>
+                <h3 class="cs-feature-card__title">Extreme-Event Exploration</h3>
+                <p>Interactive inspection of elevated heat-stress episodes.</p>
+              </li>
+              <li class="cs-feature-card">
+                <span class="cs-feature-card__num">08</span>
+                <h3 class="cs-feature-card__title">ACGIH Threshold Controls</h3>
+                <p>Configurable workload and work-rest threshold parameters.</p>
+              </li>
+              <li class="cs-feature-card">
+                <span class="cs-feature-card__num">09</span>
+                <h3 class="cs-feature-card__title">CSV &amp; PDF Export</h3>
+                <p>Client-side tabular and formatted PDF report generation.</p>
+              </li>
+            </ul>
+          </section>
+
+          <section id="technologies" class="cs-section">
+            <p class="cs-section__kicker">08 · Technologies</p>
+            <h2>Implementation Stack</h2>
+            <div class="cs-tech-grid">
+              <div class="skill-group">
+                <h3 class="skill-group__title">Frontend Core</h3>
+                <ul>
+                  <li>React</li>
+                  <li>TypeScript</li>
+                  <li>Vite</li>
+                  <li>Tailwind CSS</li>
+                </ul>
+              </div>
+              <div class="skill-group">
+                <h3 class="skill-group__title">Visualisation &amp; UI</h3>
+                <ul>
+                  <li>Custom Chart Components</li>
+                  <li>Custom Map Components</li>
+                  <li>Motion</li>
+                </ul>
+              </div>
+              <div class="skill-group">
+                <h3 class="skill-group__title">Reporting &amp; Data</h3>
+                <ul>
+                  <li>jsPDF (PDF export)</li>
+                  <li>CSV export utilities</li>
+                  <li>Pre-aggregated TS datasets</li>
+                </ul>
+              </div>
+            </div>
+          </section>
+
+          <section id="limitations" class="cs-section">
+            <p class="cs-section__kicker">09 · Limitations &amp; Methodological Considerations</p>
+            <h2>Verification Status &amp; Open Checks</h2>
+            <div class="cs-callout">
+              <p class="cs-callout__title">Publication Policy — Disputed Findings Withheld</p>
+              <p>
+                No venue-specific findings, high-risk-hour totals, or quantitative conclusions are published in this portfolio summary while internal dataset discrepancies and methodological parameters are audited and reconciled.
+              </p>
+            </div>
+            <ul class="cs-list">
+              <li><strong>Dataset consistency:</strong> Certain venue narratives and summary TypeScript files are undergoing cross-file reconciliation before any quantitative headline findings are quoted publicly.</li>
+              <li><strong>Temporal baseline alignment:</strong> The interface displays an hourly analysis period of 1 January 2024 – 28 May 2026; alignment with references to a 35-year climatological baseline requires explicit documentation.</li>
+              <li><strong>Surface parameterization:</strong> Surface albedo parameters distinguishing grass/field-turf and concrete scenarios require confirmation against model inputs and literature references.</li>
+              <li><strong>Reproducibility boundary:</strong> Raw climate datasets (ERA5 / NASA POWER) and extraction/WBGT processing scripts are not currently committed to the public repository.</li>
+              <li><strong>Asset &amp; brand hygiene:</strong> No third-party institutional logos have been reproduced in this personal portfolio. The external dashboard retains its original branding unchanged.</li>
+            </ul>
+          </section>
+
+          <section id="repository" class="cs-section">
+            <p class="cs-section__kicker">10 · Links &amp; Repository</p>
+            <h2>Live Deployment &amp; Source Code</h2>
+            <div class="cs-repo-panel">
+              <div class="cs-repo-panel__meta">
+                <h3>FIFA 2026 Heat Risk Observatory</h3>
+                <p class="cs-repo-panel__url">https://github.com/Pranav-Alok/Fifa_2026_Heat_Risk_observatory</p>
+                <p class="cs-repo-panel__url">https://fifa2k26-heatstress-equidemxtiss.netlify.app/</p>
+              </div>
+              <div class="btn-group">
+                <a class="btn btn--primary" href="https://fifa2k26-heatstress-equidemxtiss.netlify.app/" target="_blank" rel="noopener noreferrer">
+                  <span>View Live Dashboard ↗</span>
+                </a>
+                <a class="btn btn--secondary" href="https://github.com/Pranav-Alok/Fifa_2026_Heat_Risk_observatory" target="_blank" rel="noopener noreferrer">
+                  <span>View GitHub Repository ↗</span>
+                </a>
+              </div>
+            </div>
+            <p class="section-note">
+              This portfolio entry documents verified repository structure and methodology without modifying either the external repository or the live Netlify deployment.
+            </p>
+          </section>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom">
+        <p>© 2026 Pranav Alok · <a href="../index.html#projects">Return to Projects &amp; Research Portfolio</a></p>
+        <p><a href="#case-study-title">Back to top ↑</a></p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

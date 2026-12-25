@@ -1,0 +1,55 @@
+{
+  "_meta": {
+    "description": "Education records and categorised technical/analytical skills.",
+    "lastUpdated": "2026-12-25",
+    "verificationPending": [
+      "Confirm official current CGPA before publishing (previous index.html listed 8.4/10; audit notes 8.8/10 shared separately). Left unpublished intentionally.",
+      "Confirm exact list of completed coursework and whether to display semester highlights.",
+      "Review skill categories and remove or add tools based on verified hands-on work."
+    ]
+  },
+  "education": [
+    {
+      "id": "tiss-bsc",
+      "institution": "Tata Institute of Social Sciences, Mumbai",
+      "degree": "B.Sc. Analytics and Sustainability Studies",
+      "period": "2023–2027",
+      "status": "In Progress",
+      "cgpa": null,
+      "cgpaPublished": false,
+      "cgpaNote": "Withheld pending official verification (audit notes discrepancy between 8.4/10 and 8.8/10).",
+      "courseworkNote": "Core areas listed from existing portfolio; confirm against latest transcript.",
+      "coursework": [
+        "Probability Theory",
+        "Statistical Inference",
+        "Linear Algebra",
+        "Optimization",
+        "Spatial Analysis",
+        "Environmental Economics",
+        "Applied Machine Learning"
+      ]
+    }
+  ],
+  "skillCategories": [
+    {
+      "category": "Programming & Data Analysis",
+      "items": ["Python", "NumPy", "pandas", "matplotlib", "R Programming"]
+    },
+    {
+      "category": "Statistical Modelling & ML",
+      "items": ["Statistical Inference", "Statistical Modelling", "scikit-learn", "Machine Learning"]
+    },
+    {
+      "category": "Spatial Analytics & GIS",
+      "items": ["Spatial Analysis", "Kriging", "IDW Interpolation", "Thin Plate Spline"]
+    },
+    {
+      "category": "Climate & Sustainability Research",
+      "items": ["Climate Analytics", "NetCDF Datasets", "Input-Output Analysis (Interest)", "Sustainability Reporting (BRSR)"]
+    },
+    {
+      "category": "Data Infrastructure & Workflow",
+      "items": ["PostgreSQL", "Git & GitHub"]
+    }
+  ]
+}
