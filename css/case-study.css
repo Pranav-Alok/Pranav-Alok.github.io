@@ -1,0 +1,622 @@
+/* ==========================================================================
+   Editorial Case Study Layout (case-study.css)
+   Extends main.css / components.css tokens for standalone project pages.
+   ========================================================================== */
+
+@layer components {
+  .cs-hero {
+    padding-block: clamp(2.5rem, 5vw, 4rem) clamp(2rem, 4vw, 3rem);
+    background-color: var(--bg-canvas);
+    background-image:
+      linear-gradient(to right, rgba(20, 33, 61, 0.03) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(20, 33, 61, 0.03) 1px, transparent 1px);
+    background-size: 48px 48px;
+    border-block-end: 1px solid var(--border-strong);
+  }
+
+  .cs-breadcrumb {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    font-family: var(--font-mono);
+    font-size: var(--text-xs);
+    color: var(--accent-blue);
+    text-decoration: none;
+    margin-block-end: 1.5rem;
+  }
+
+  .cs-breadcrumb:hover {
+    color: var(--ink-primary);
+    text-decoration: underline;
+    text-underline-offset: 0.25em;
+  }
+
+  .cs-hero__grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1.3fr) minmax(16rem, 0.7fr);
+    gap: clamp(1.75rem, 4vw, 3.5rem);
+    align-items: end;
+  }
+
+  .cs-hero__meta {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.6rem 0.9rem;
+    margin-block-end: 0.95rem;
+  }
+
+  .cs-hero__title {
+    font-size: clamp(2rem, 1.45rem + 2.2vw, 3.1rem);
+    margin-block-end: 1rem;
+    max-inline-size: 18ch;
+  }
+
+  .cs-hero__lead {
+    font-size: var(--text-lg);
+    color: var(--ink-secondary);
+    line-height: var(--leading-relaxed);
+    max-inline-size: 60ch;
+    margin-block-end: 1.5rem;
+  }
+
+  .cs-meta-card {
+    background-color: var(--bg-surface);
+    border: 1px solid var(--border-strong);
+    border-block-start: 3px solid var(--ink-primary);
+    border-radius: var(--radius-md);
+    padding: 1.25rem 1.35rem;
+    box-shadow: var(--shadow-card);
+    display: grid;
+    gap: 0.75rem;
+  }
+
+  .cs-meta-row {
+    display: grid;
+    gap: 0.15rem;
+    padding-block-end: 0.65rem;
+    border-block-end: 1px solid var(--border-subtle);
+  }
+
+  .cs-meta-row:last-child {
+    padding-block-end: 0;
+    border-block-end: 0;
+  }
+
+  .cs-meta-row dt {
+    font-family: var(--font-mono);
+    font-size: 0.68rem;
+    letter-spacing: 0.07em;
+    text-transform: uppercase;
+    color: var(--ink-muted);
+  }
+
+  .cs-meta-row dd {
+    font-size: var(--text-sm);
+    font-weight: 500;
+    color: var(--ink-primary);
+  }
+
+  /* Article Body + Sticky TOC */
+  .cs-body {
+    padding-block: clamp(2.75rem, 5vw, 4.25rem);
+    background-color: var(--bg-surface);
+  }
+
+  .cs-layout {
+    display: grid;
+    grid-template-columns: minmax(12rem, 15.5rem) minmax(0, 1fr);
+    gap: clamp(2rem, 4.5vw, 4.25rem);
+    align-items: start;
+  }
+
+  .cs-layout > * {
+    min-inline-size: 0;
+  }
+
+  .cs-toc {
+    position: sticky;
+    inset-block-start: calc(var(--header-height) + 1.75rem);
+    padding: 1.15rem;
+    background-color: var(--bg-canvas);
+    border: 1px solid var(--border-subtle);
+    border-radius: var(--radius-sm);
+  }
+
+  .cs-toc__title {
+    font-family: var(--font-mono);
+    font-size: 0.7rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--ink-muted);
+    margin-block-end: 0.75rem;
+    padding-block-end: 0.5rem;
+    border-block-end: 1px solid var(--border-subtle);
+  }
+
+  .cs-toc ol {
+    list-style: none;
+    display: grid;
+    gap: 0.45rem;
+  }
+
+  .cs-toc a {
+    display: block;
+    font-size: 0.84rem;
+    color: var(--ink-secondary);
+    text-decoration: none;
+    padding-block: 0.15rem;
+    border-inline-start: 2px solid transparent;
+    padding-inline-start: 0.55rem;
+  }
+
+  .cs-toc a:hover {
+    color: var(--ink-primary);
+    border-inline-start-color: var(--accent-orange);
+  }
+
+  .cs-content {
+    display: grid;
+    gap: clamp(2.25rem, 4vw, 3.25rem);
+    min-inline-size: 0;
+  }
+
+  .cs-section {
+    padding-block-start: 1.5rem;
+    border-block-start: 1px solid var(--border-subtle);
+    display: grid;
+    gap: 0.9rem;
+    min-inline-size: 0;
+  }
+
+  .cs-section:first-child {
+    padding-block-start: 0;
+    border-block-start: 0;
+  }
+
+  .cs-section__kicker {
+    font-family: var(--font-mono);
+    font-size: 0.72rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--accent-orange-text);
+    font-weight: 500;
+  }
+
+  .cs-section h2 {
+    font-size: clamp(1.45rem, 1.2rem + 0.75vw, 1.85rem);
+    margin-block-start: -0.35rem;
+  }
+
+  .cs-section p {
+    font-size: var(--text-base);
+    line-height: var(--leading-relaxed);
+    color: var(--ink-secondary);
+  }
+
+  .cs-list {
+    margin: 0;
+    padding-inline-start: 1.3rem;
+    display: grid;
+    gap: 0.55rem;
+    font-size: var(--text-base);
+    line-height: var(--leading-normal);
+    color: var(--ink-secondary);
+    max-inline-size: 68ch;
+  }
+
+  /* Methodology fact table */
+  .cs-spec-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem;
+    margin-block-start: 0.35rem;
+  }
+
+  .cs-spec-card {
+    padding: 1.15rem 1.25rem;
+    background-color: var(--bg-canvas);
+    border: 1px solid var(--border-subtle);
+    border-inline-start: 3px solid var(--accent-teal);
+    border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+  }
+
+  .cs-spec-card__label {
+    font-family: var(--font-mono);
+    font-size: 0.69rem;
+    letter-spacing: 0.07em;
+    text-transform: uppercase;
+    color: var(--accent-teal-hover);
+    margin-block-end: 0.35rem;
+  }
+
+  .cs-spec-card__value {
+    font-family: var(--font-serif);
+    font-size: 1.18rem;
+    color: var(--ink-primary);
+    margin-block-end: 0.35rem;
+  }
+
+  .cs-spec-card p {
+    font-size: var(--text-sm);
+    color: var(--ink-muted);
+    line-height: 1.5;
+  }
+
+  /* Architecture Diagram Plate */
+  .cs-figure {
+    margin: 0.35rem 0 0;
+    background-color: #faf9f6;
+    border: 1px solid var(--border-strong);
+    border-radius: var(--radius-md);
+    overflow: hidden;
+    min-inline-size: 0;
+    max-inline-size: 100%;
+  }
+
+  .cs-figure__bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    padding: 0.65rem 1.1rem;
+    background-color: var(--bg-subtle);
+    border-block-end: 1px solid var(--border-subtle);
+    font-family: var(--font-mono);
+    font-size: 0.7rem;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+  }
+
+  .cs-figure__fig {
+    color: var(--accent-orange-text);
+    font-weight: 500;
+  }
+
+  .cs-figure__body {
+    padding: 1.15rem;
+    overflow-x: auto;
+    min-inline-size: 0;
+    max-inline-size: 100%;
+  }
+
+  .cs-figure__body svg {
+    inline-size: 100%;
+    min-inline-size: 36rem;
+    block-size: auto;
+  }
+
+  .cs-figure figcaption {
+    padding: 0.7rem 1.1rem;
+    background-color: var(--bg-canvas);
+    border-block-start: 1px solid var(--border-subtle);
+    font-family: var(--font-mono);
+    font-size: 0.71rem;
+    color: var(--ink-muted);
+    line-height: 1.5;
+  }
+
+  /* 9 Verified Capabilities Grid */
+  .cs-features-grid {
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 0.9rem;
+    margin-block-start: 0.35rem;
+  }
+
+  .cs-feature-card {
+    padding: 1rem 1.1rem;
+    background-color: var(--bg-canvas);
+    border: 1px solid var(--border-subtle);
+    border-radius: var(--radius-sm);
+    display: grid;
+    gap: 0.35rem;
+  }
+
+  .cs-feature-card__num {
+    font-family: var(--font-mono);
+    font-size: 0.68rem;
+    color: var(--accent-orange-text);
+    letter-spacing: 0.05em;
+  }
+
+  .cs-feature-card__title {
+    font-family: var(--font-serif);
+    font-size: 1.06rem;
+    color: var(--ink-primary);
+    line-height: 1.25;
+  }
+
+  .cs-feature-card p {
+    font-size: var(--text-xs);
+    color: var(--ink-muted);
+    line-height: 1.5;
+  }
+
+  /* Technology Columns */
+  .cs-tech-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1rem;
+  }
+
+  /* Limitations Callout */
+  .cs-callout {
+    padding: 1.15rem 1.35rem;
+    background-color: var(--accent-orange-soft);
+    border: 1px solid rgba(194, 89, 43, 0.28);
+    border-inline-start: 3px solid var(--accent-orange);
+    border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+    display: grid;
+    gap: 0.55rem;
+  }
+
+  .cs-callout__title {
+    font-family: var(--font-mono);
+    font-size: 0.72rem;
+    letter-spacing: 0.07em;
+    text-transform: uppercase;
+    color: var(--accent-orange-text);
+    font-weight: 600;
+  }
+
+  .cs-callout p {
+    font-size: var(--text-sm);
+    color: var(--ink-primary);
+    line-height: 1.6;
+  }
+
+  /* Repository CTA Panel */
+  .cs-repo-panel {
+    padding: 1.5rem 1.65rem;
+    background-color: var(--bg-canvas);
+    border: 1px solid var(--border-strong);
+    border-radius: var(--radius-md);
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.25rem;
+  }
+
+  .cs-repo-panel__meta {
+    display: grid;
+    gap: 0.35rem;
+  }
+
+  .cs-repo-panel__url {
+    font-family: var(--font-mono);
+    font-size: var(--text-xs);
+    color: var(--ink-muted);
+    word-break: break-all;
+  }
+
+  /* Full-width Live Observatory Embed Band */
+  .cs-embed-band {
+    padding-block: clamp(2.5rem, 5vw, 3.75rem);
+    background-color: var(--bg-subtle);
+    border-block-end: 1px solid var(--border-strong);
+  }
+
+  .cs-embed-head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 1.25rem 2rem;
+    margin-block-end: 1.35rem;
+  }
+
+  .cs-embed-head h2 {
+    font-size: clamp(1.6rem, 1.3rem + 0.9vw, 2.15rem);
+  }
+
+  .cs-embed-head p {
+    font-size: var(--text-sm);
+    color: var(--ink-muted);
+    margin-block-start: 0.4rem;
+    max-inline-size: 56ch;
+  }
+
+  .cs-embed-shell {
+    background-color: var(--bg-surface);
+    border: 1px solid var(--border-strong);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-card);
+    overflow: hidden;
+  }
+
+  .cs-embed-bar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem 1rem;
+    padding: 0.7rem 1.15rem;
+    background-color: var(--bg-canvas);
+    border-block-end: 1px solid var(--border-subtle);
+  }
+
+  .cs-embed-bar__info {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.55rem;
+    min-inline-size: 0;
+  }
+
+  .cs-embed-bar__dot {
+    inline-size: 0.5rem;
+    block-size: 0.5rem;
+    border-radius: 50%;
+    background-color: var(--accent-teal);
+    flex-shrink: 0;
+  }
+
+  .cs-embed-bar__url {
+    font-family: var(--font-mono);
+    font-size: 0.72rem;
+    color: var(--ink-secondary);
+    overflow-wrap: anywhere;
+  }
+
+  .cs-embed-iframe {
+    display: block;
+    inline-size: 100%;
+    block-size: 780px;
+    border: 0;
+    background-color: var(--bg-surface);
+  }
+
+  .cs-embed-note {
+    margin-block-start: 0.9rem;
+    font-size: var(--text-xs);
+    color: var(--ink-muted);
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.5rem 1.25rem;
+  }
+
+  .cs-embed-note a {
+    color: var(--accent-blue);
+    text-decoration: underline;
+    text-underline-offset: 0.22em;
+    font-weight: 500;
+  }
+
+  /* Role & Contributions Two-Column Split */
+  .cs-role-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem;
+    margin-block-start: 0.35rem;
+  }
+
+  .cs-role-card {
+    padding: 1.25rem 1.35rem;
+    background-color: var(--bg-canvas);
+    border: 1px solid var(--border-subtle);
+    border-block-start: 2px solid var(--ink-primary);
+    border-radius: var(--radius-sm);
+    display: grid;
+    align-content: start;
+    gap: 0.65rem;
+  }
+
+  .cs-role-card--collab {
+    border-block-start-color: var(--accent-teal);
+  }
+
+  .cs-role-card__label {
+    font-family: var(--font-mono);
+    font-size: 0.7rem;
+    letter-spacing: 0.07em;
+    text-transform: uppercase;
+    color: var(--accent-blue-hover);
+    font-weight: 600;
+  }
+
+  .cs-role-card--collab .cs-role-card__label {
+    color: var(--accent-teal-hover);
+  }
+
+  .cs-role-card ul {
+    margin: 0;
+    padding-inline-start: 1.2rem;
+    display: grid;
+    gap: 0.4rem;
+    font-size: var(--text-sm);
+    color: var(--ink-secondary);
+    line-height: 1.5;
+  }
+
+  .cs-role-card p {
+    font-size: var(--text-sm);
+    color: var(--ink-secondary);
+    line-height: 1.6;
+  }
+
+  /* Sub-nav anchor pills in hero */
+  .cs-nav-pills {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.55rem;
+    margin-block-start: 1rem;
+  }
+
+  .cs-nav-pill {
+    font-family: var(--font-mono);
+    font-size: 0.74rem;
+    color: var(--ink-secondary);
+    text-decoration: none;
+    padding: 0.35rem 0.75rem;
+    background-color: var(--bg-surface);
+    border: 1px solid var(--border-subtle);
+    border-radius: 999px;
+  }
+
+  .cs-nav-pill:hover {
+    color: var(--ink-primary);
+    border-color: var(--accent-blue);
+  }
+
+  @media (max-width: 60rem) {
+    .cs-embed-iframe {
+      block-size: min(74dvh, 42rem);
+    }
+
+    .cs-hero__grid,
+    .cs-layout {
+      grid-template-columns: minmax(0, 1fr);
+    }
+
+    .cs-toc {
+      position: static;
+    }
+
+    .cs-features-grid,
+    .cs-tech-grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+
+  @media (max-width: 42rem) {
+    .cs-embed-iframe {
+      block-size: min(72dvh, 36rem);
+      min-block-size: 26rem;
+    }
+
+    .cs-role-grid {
+      grid-template-columns: minmax(0, 1fr);
+    }
+
+    .cs-header .header-inner {
+      gap: 0.65rem;
+    }
+
+    .cs-header .site-brand__text {
+      display: none;
+    }
+
+    .cs-header.is-wide .site-menu a {
+      padding-inline: 0.45rem;
+      font-size: 0.8rem;
+    }
+
+    .cs-header.is-wide .site-menu .nav-cv-link {
+      margin-inline-start: 0.25rem;
+      padding: 0.35rem 0.65rem;
+      font-size: 0.7rem;
+    }
+
+    .cs-spec-grid,
+    .cs-features-grid,
+    .cs-tech-grid {
+      grid-template-columns: minmax(0, 1fr);
+    }
+  }
+}

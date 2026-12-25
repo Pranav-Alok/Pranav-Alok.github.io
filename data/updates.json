@@ -1,0 +1,19 @@
+{
+  "_meta": {
+    "description": "Public chronological record reserved strictly for verified academic, research, and professional milestones. Internal website maintenance notes should not be published in items.",
+    "lastUpdated": "2026-12-25",
+    "entrySchema": {
+      "id": "unique-slug",
+      "date": "YYYY-MM",
+      "category": "Research | Publication | Award | Fieldwork | Role | Milestone",
+      "title": "Short factual headline",
+      "summary": "Concise verified summary",
+      "link": "Optional verified URL or null",
+      "published": true
+    },
+    "verificationPending": [
+      "Add verified academic, research, publication, fieldwork, or professional milestones here with supporting links when ready."
+    ]
+  },
+  "items": []
+}

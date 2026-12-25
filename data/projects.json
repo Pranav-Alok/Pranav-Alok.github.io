@@ -1,0 +1,367 @@
+{
+  "_meta": {
+    "description": "Projects & Research Portfolio database. Follows the strict 17-field schema plus verification metadata. Entries with publication_visibility !== 'public' are never rendered on the live site.",
+    "lastUpdated": "2026-12-25",
+    "categories": [
+      "Climate & Environmental Analytics",
+      "Economics & Production Networks",
+      "Spatial & Applied Data Analytics"
+    ],
+    "allowedStatuses": [
+      "Completed",
+      "Ongoing",
+      "Exploratory",
+      "Draft / Verification required"
+    ],
+    "allowedVisibility": [
+      "public",
+      "unpublished"
+    ],
+    "requiredFields": [
+      "title",
+      "slug",
+      "category",
+      "status",
+      "period",
+      "affiliation",
+      "summary",
+      "research_question",
+      "objectives",
+      "methodology",
+      "datasets",
+      "technologies",
+      "findings",
+      "deliverables",
+      "links",
+      "featured",
+      "publication_visibility"
+    ],
+    "sourcesInspected": [
+      "https://github.com/Pranav-Alok/Fifa_2026_Heat_Risk_observatory (reviewed structure & metadata per owner)",
+      "docs/FIFA_2026_AUDIT_NOTE.md",
+      "resume.pdf (repository root, May 2026)",
+      "docs/PORTFOLIO_AUDIT.md",
+      "previous index.html (git commit 7e06e26)"
+    ],
+    "embeddedResumeLinksFound": [
+      "https://github.com/Pranav-Alok",
+      "https://www.linkedin.com/in/pranav-alok-aa0664338/",
+      "https://drive.google.com/drive/folders/1vf47tBfW5L_VKJYgq91yd3DnHU1FhDYV?usp=sharing (listed as writing samples folder in resume.pdf; confirm file mapping & public access before linking)"
+    ]
+  },
+  "items": [
+    {
+      "title": "FIFA 2026 Heat Risk Observatory",
+      "slug": "fifa-2026-heat-risk-observatory",
+      "category": "Climate & Environmental Analytics",
+      "status": "Draft / Verification required",
+      "period": "Hourly analysis window displayed: 1 January 2024 – 28 May 2026 (baseline clarification pending)",
+      "affiliation": "Collaborative Project (text-only attribution pending branding permission)",
+      "summary": "An interactive climate-risk observatory built as a collaborative project to examine historical heat exposure conditions across FIFA 2026 host venues using WBGT analysis, geospatial visualization, surface-based scenarios, and construction-period exposure assessment. Individual contributions span climate-data acquisition and preparation, significant analytical work, data structuring and integration, and substantial dashboard development.",
+      "role_contributions": [
+        "Climate-data acquisition and preparation",
+        "Significant analytical work",
+        "Analytical data structuring and integration",
+        "Substantial dashboard development and implementation"
+      ],
+      "collaboration_note": "Collaborative project. The external live dashboard retains its original branding; no institutional logos are reproduced on this personal portfolio and no institutional endorsement is implied.",
+      "research_question": "How can historical heat-stress indicators (WBGT), surface scenarios, and occupational thresholds be structured into an interactive framework for examining heat exposure across FIFA 2026 host stadiums and training facilities?",
+      "objectives": [
+        "Map FIFA 2026 stadiums and training facilities with interactive country and facility-type filtering.",
+        "Support stadium-level heat exploration through monthly and hourly WBGT profiles and extreme-event views.",
+        "Compare grass/field-turf versus concrete surface scenarios and assess construction-period heat exposure.",
+        "Provide configurable ACGIH workload and work-rest threshold settings alongside CSV and PDF report export."
+      ],
+      "methodology": "ERA5 and NASA POWER are identified as climate data sources feeding the Liljegren WBGT model, paired with ACGIH workload and work-rest threshold configurations. Displayed hourly analysis spans 1 January 2024 to 28 May 2026; baseline framing and surface-albedo parameters remain under verification.",
+      "datasets": [
+        "ERA5 reanalysis (identified as data source; raw files and extraction scripts not in repository).",
+        "NASA POWER (identified as data source; raw files and extraction scripts not in repository).",
+        "Pre-aggregated TypeScript summary modules for stadium, pitch, and concrete views (reconciliation pending)."
+      ],
+      "technologies": [
+        "React",
+        "TypeScript",
+        "Vite",
+        "Tailwind CSS",
+        "Custom Chart & Map Components",
+        "Motion",
+        "jsPDF"
+      ],
+      "findings": null,
+      "deliverables": [
+        "Interactive stadium and training-facility mapping",
+        "Country and facility-type filtering",
+        "Stadium-level heat analysis with monthly and hourly heat profiles",
+        "Grass/field-turf versus concrete surface scenarios",
+        "Construction-period analysis and extreme-event exploration",
+        "ACGIH workload and work-rest threshold configuration",
+        "CSV and PDF report generation (jsPDF)"
+      ],
+      "links": [
+        {
+          "label": "Live Dashboard",
+          "url": "https://fifa2k26-heatstress-equidemxtiss.netlify.app/"
+        },
+        {
+          "label": "GitHub Repository",
+          "url": "https://github.com/Pranav-Alok/Fifa_2026_Heat_Risk_observatory"
+        }
+      ],
+      "featured": true,
+      "publication_visibility": "public",
+      "case_study_url": "projects/fifa-2026-heat-risk-observatory.html",
+      "embed_url": "https://fifa2k26-heatstress-equidemxtiss.netlify.app/",
+      "internal_audit_note": "docs/FIFA_2026_AUDIT_NOTE.md",
+      "schematic": "heat-observatory",
+      "media": null,
+      "missing_evidence": [
+        "Venue-level findings and high-risk-hour totals remain withheld pending internal data reconciliation (see docs/FIFA_2026_AUDIT_NOTE.md).",
+        "Clarify relationship between the displayed 1 January 2024 – 28 May 2026 hourly window and any 35-year baseline reference.",
+        "Confirm surface albedo parameters for grass/field-turf versus concrete scenarios.",
+        "Archive or document raw ERA5/NASA POWER extraction and Liljegren WBGT model-processing scripts.",
+        "Attach approved genuine screenshots without copying third-party institutional logos."
+      ],
+      "verification_notes": "Source repository verified. Application capabilities, stack, and documented methodology reflect reviewed repository structure; disputed findings and numbers are withheld pending internal audit resolution."
+    },
+    {
+      "title": "PM2.5 Spatial Mapper",
+      "slug": "pm25-spatial-mapper",
+      "category": "Spatial & Applied Data Analytics",
+      "status": "Draft / Verification required",
+      "period": null,
+      "affiliation": "Independent Research Project (per resume.pdf)",
+      "summary": "Regional air-pollution analysis framework comparing spatial interpolation approaches on multi-day PM2.5 observations to examine spatial error and exposure uncertainty.",
+      "research_question": "How do alternative deterministic and geostatistical spatial interpolation methods compare when estimating regional PM2.5 exposure across irregularly spaced monitoring stations?",
+      "objectives": [
+        "Build a transparent, reproducible spatial interpolation workflow for multi-day PM2.5 observations.",
+        "Compare IDW, Kriging, and Thin Plate Spline methods using repeated randomized train–test splits.",
+        "Evaluate prediction errors (RMSE and MAE) and spatial error patterns related to exposure uncertainty."
+      ],
+      "methodology": "Daily spatial interpolation using Inverse Distance Weighting (IDW), Kriging, and Thin Plate Spline methods evaluated with repeated randomized train–test splits using RMSE and MAE error metrics.",
+      "datasets": [
+        "Multi-day PM2.5 monitoring station observations across North India (exact source agency, station list, and date range pending verification; resume.pdf notes 100+ stations)."
+      ],
+      "technologies": [
+        "Python",
+        "IDW",
+        "Kriging",
+        "Thin Plate Spline",
+        "Spatial Cross-Validation"
+      ],
+      "findings": null,
+      "deliverables": [],
+      "links": [],
+      "featured": false,
+      "publication_visibility": "public",
+      "schematic": "spatial-interpolation",
+      "media": null,
+      "missing_evidence": [
+        "Confirm final project status (Completed, Ongoing, or Exploratory) and period/dates.",
+        "Verify monitoring-station count, source agency (e.g., CPCB or other), and observation dates.",
+        "Supply verified RMSE/MAE comparison tables and spatial error maps (if cleared for public sharing).",
+        "Provide GitHub repository URL, notebook, or written report link."
+      ],
+      "verification_notes": "Scope grounded in resume.pdf and previous index.html. Quantitative metrics and findings omitted until primary outputs are attached."
+    },
+    {
+      "title": "Kochi Transport Analytics Dashboard",
+      "slug": "kochi-transport-analytics-dashboard",
+      "category": "Spatial & Applied Data Analytics",
+      "status": "Draft / Verification required",
+      "period": null,
+      "affiliation": "Applied Urban Analytics Project (resume.pdf references Kochi City Municipal Corporation — confirm attribution)",
+      "summary": "Integrated analytical dashboard structuring multimodal urban transport and mobility-related datasets into indicators of usage, connectivity, and system performance.",
+      "research_question": "How can heterogeneous multimodal transport datasets be structured into interpretable indicators supporting urban mobility planning and policy review in Kochi?",
+      "objectives": [
+        "Structure and clean heterogeneous multimodal transport and mobility datasets.",
+        "Construct interpretable indicators of usage, connectivity, and system performance.",
+        "Synthesize quantitative outputs into system-level insights relevant for urban transport policy."
+      ],
+      "methodology": "Data integration, exploratory data analysis, and indicator design synthesized into an interactive analytical dashboard.",
+      "datasets": [
+        "Multimodal urban transport and mobility-related datasets for Kochi (exact source files, years, and sharing permissions pending verification)."
+      ],
+      "technologies": [
+        "Python",
+        "Data Visualisation",
+        "Urban Mobility Analytics"
+      ],
+      "findings": null,
+      "deliverables": [],
+      "links": [],
+      "featured": false,
+      "publication_visibility": "public",
+      "schematic": "transit-network",
+      "media": null,
+      "missing_evidence": [
+        "Confirm clearance to reference Kochi City Municipal Corporation and exact project role/period.",
+        "Confirm whether underlying datasets are public or restricted.",
+        "Supply genuine dashboard screenshots, live URL, or non-confidential summary report.",
+        "Confirm final project status and verifiable outputs."
+      ],
+      "verification_notes": "Scope grounded in resume.pdf and previous index.html. Attribution wording should be verified before final publication."
+    },
+    {
+      "title": "BRSR Sustainability Analytics",
+      "slug": "brsr-sustainability-analytics",
+      "category": "Economics & Production Networks",
+      "status": "Draft / Verification required",
+      "period": null,
+      "affiliation": "Applied Research Project (per resume.pdf)",
+      "summary": "Comparative empirical assessment of Indian steel companies' transition preparedness using Business Responsibility and Sustainability Reporting (BRSR) disclosures and materiality-based indicators.",
+      "research_question": "How comparable are Indian steel companies' sustainability disclosures under India's BRSR framework when translated into quantitative transition-preparedness indicators?",
+      "objectives": [
+        "Operationalize qualitative BRSR sustainability disclosures into structured quantitative measures.",
+        "Conduct cross-firm comparative analysis using materiality-based indicators.",
+        "Document methodological limitations in assessing transition risk under carbon-constrained scenarios."
+      ],
+      "methodology": "Comparative disclosure analysis transforming qualitative BRSR filings into structured quantitative and materiality-oriented indicators.",
+      "datasets": [
+        "BRSR sustainability disclosures for Indian steel companies (exact company sample, financial years, and filing URLs pending verification)."
+      ],
+      "technologies": [
+        "Python",
+        "BRSR Framework",
+        "Comparative Analysis",
+        "Materiality Mapping"
+      ],
+      "findings": null,
+      "deliverables": [],
+      "links": [],
+      "featured": false,
+      "publication_visibility": "public",
+      "schematic": "disclosure-matrix",
+      "media": null,
+      "missing_evidence": [
+        "Confirm exact company sample, financial years, and filing sources.",
+        "Confirm direct link to the 'Corporate Sustainability (BRSR) Analysis Report' PDF referenced in resume.pdf (embedded Drive folder found; individual PDF mapping unconfirmed).",
+        "Confirm indicator scoring rubric and verified findings/charts.",
+        "Confirm final project status and period."
+      ],
+      "verification_notes": "Scope grounded in resume.pdf. resume.pdf lists a writing sample PDF under an embedded Google Drive folder link."
+    },
+    {
+      "title": "Climate Risk Assessment",
+      "slug": "climate-risk-assessment",
+      "category": "Climate & Environmental Analytics",
+      "status": "Draft / Verification required",
+      "period": null,
+      "affiliation": "Course Research Project — TISS Mumbai (per resume.pdf)",
+      "summary": "Historical rainfall variability and extreme precipitation study using gridded NetCDF climate datasets to build drought and flood risk indicators (resume.pdf references Varanasi).",
+      "research_question": "How do historical rainfall variability and extreme precipitation thresholds characterise drought and flood risk indicators in gridded climate records?",
+      "objectives": [
+        "Analyze historical rainfall variability and extreme precipitation events from gridded NetCDF data.",
+        "Construct drought and flood risk indicators via statistical thresholds and temporal aggregation.",
+        "Interpret findings in the context of monsoon variability and regional agricultural vulnerability."
+      ],
+      "methodology": "Temporal aggregation and statistical threshold analysis applied to gridded NetCDF climate datasets.",
+      "datasets": [
+        "Gridded NetCDF climate datasets (exact data provider, resolution, baseline period, and study domain pending confirmation; resume.pdf writing sample references Varanasi)."
+      ],
+      "technologies": [
+        "Python",
+        "NetCDF",
+        "Statistical Thresholding",
+        "Temporal Aggregation"
+      ],
+      "findings": null,
+      "deliverables": [],
+      "links": [],
+      "featured": false,
+      "publication_visibility": "public",
+      "schematic": "climate-series",
+      "media": null,
+      "missing_evidence": [
+        "Confirm NetCDF source provider, spatial resolution, time period, and exact study region (Varanasi).",
+        "Confirm direct link to 'Drought and Flood Risk Assessment for Varanasi using Climate Data' PDF referenced in resume.pdf.",
+        "Supply verified threshold definitions, charts, maps, or repository link.",
+        "Confirm course name, semester/year, and final status."
+      ],
+      "verification_notes": "Scope grounded in resume.pdf and previous index.html. Individual PDF link not mapped yet."
+    },
+    {
+      "title": "Heat Conditions Across Labour Sectors",
+      "slug": "heat-conditions-across-labour-sectors",
+      "category": "Climate & Environmental Analytics",
+      "status": "Draft / Verification required",
+      "period": null,
+      "affiliation": null,
+      "summary": null,
+      "research_question": null,
+      "objectives": [],
+      "methodology": null,
+      "datasets": [],
+      "technologies": [],
+      "findings": null,
+      "deliverables": [],
+      "links": [],
+      "featured": false,
+      "publication_visibility": "unpublished",
+      "schematic": "climate-series",
+      "media": null,
+      "missing_evidence": [
+        "No documentation exists in this repository or resume.pdf.",
+        "Check confidentiality and employer disclosure clearance if linked to internship work (e.g., Equidem noted in docs/PORTFOLIO_AUDIT.md).",
+        "Do not publish internal datasets, unpublished findings, or restricted descriptions without explicit clearance.",
+        "Supply cleared summary, period, affiliation, methodology, non-confidential datasets, status, and public links (if permitted)."
+      ],
+      "verification_notes": "Kept unpublished pending documentation and explicit employer/confidentiality clearance check."
+    },
+    {
+      "title": "Steel Industry MRIO and Decarbonisation Research",
+      "slug": "steel-industry-mrio-decarbonisation",
+      "category": "Economics & Production Networks",
+      "status": "Draft / Verification required",
+      "period": null,
+      "affiliation": null,
+      "summary": null,
+      "research_question": null,
+      "objectives": [],
+      "methodology": null,
+      "datasets": [],
+      "technologies": [],
+      "findings": null,
+      "deliverables": [],
+      "links": [],
+      "featured": false,
+      "publication_visibility": "unpublished",
+      "schematic": "disclosure-matrix",
+      "media": null,
+      "missing_evidence": [
+        "No dedicated documentation exists in this repository or resume.pdf (distinct from BRSR corporate disclosure project).",
+        "Confirm project period, affiliation/advisor, and status (Completed / Ongoing / Exploratory).",
+        "Specify MRIO database/table used (name, base year, sector aggregation) and analytical methodology.",
+        "Supply research question, objectives, verified findings, technologies, deliverables, and repository/report links."
+      ],
+      "verification_notes": "Kept unpublished until MRIO methodology, data source, and verified outputs are provided."
+    },
+    {
+      "title": "US Tariffs and India's Production Network",
+      "slug": "us-tariffs-india-production-network",
+      "category": "Economics & Production Networks",
+      "status": "Draft / Verification required",
+      "period": null,
+      "affiliation": null,
+      "summary": null,
+      "research_question": null,
+      "objectives": [],
+      "methodology": null,
+      "datasets": [],
+      "technologies": [],
+      "findings": null,
+      "deliverables": [],
+      "links": [],
+      "featured": false,
+      "publication_visibility": "unpublished",
+      "schematic": "transit-network",
+      "media": null,
+      "missing_evidence": [
+        "No documentation exists in this repository or resume.pdf.",
+        "Confirm project period, affiliation, and status (Completed / Ongoing / Exploratory).",
+        "Specify input-output / trade datasets, tariff scenarios, and network modelling methodology.",
+        "Supply research question, objectives, verified findings, technologies, deliverables, and repository/report links."
+      ],
+      "verification_notes": "Kept unpublished until verified project documentation and evidence are supplied."
+    }
+  ]
+}

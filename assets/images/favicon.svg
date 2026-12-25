@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Pranav Alok monogram">
+  <rect width="64" height="64" rx="12" fill="#14213d"/>
+  <circle cx="32" cy="32" r="21" fill="none" stroke="#3c6e91" stroke-width="1.25" stroke-dasharray="3 3"/>
+  <line x1="32" y1="7" x2="32" y2="15" stroke="#c2592b" stroke-width="1.75"/>
+  <line x1="32" y1="49" x2="32" y2="57" stroke="#3c6e91" stroke-width="1.25"/>
+  <text x="32" y="40" text-anchor="middle" fill="#f7f5f0" font-family="Georgia, serif" font-size="22" font-weight="600" letter-spacing="1">PA</text>
+</svg>

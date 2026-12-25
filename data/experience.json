@@ -1,0 +1,38 @@
+{
+  "_meta": {
+    "description": "Experience, internships, and fieldwork entries. Do not publish confidential or uncleared organisational descriptions.",
+    "lastUpdated": "2026-12-25",
+    "verificationPending": [
+      "Confirm dates, location, supervisors/partners, and publishable wording for Field & Applied Research.",
+      "Add Equidem internship entry only after verifying role title, dates, approved description, and public disclosure clearance."
+    ]
+  },
+  "items": [
+    {
+      "id": "field-applied-research",
+      "type": "Fieldwork",
+      "role": "Field & Applied Research",
+      "organisation": "Academic Field Studies (TISS Mumbai)",
+      "period": "Dates to be confirmed",
+      "location": "Maharashtra & Kochi (pending confirmation)",
+      "published": true,
+      "verificationStatus": "pending_details",
+      "summary": "Field-based environmental and urban analytics work translating qualitative observations into structured quantitative analysis.",
+      "highlights": [],
+      "links": []
+    },
+    {
+      "id": "equidem-placeholder",
+      "type": "Internship",
+      "role": "Internship (Pending Confirmation)",
+      "organisation": "Equidem",
+      "period": null,
+      "location": null,
+      "published": false,
+      "verificationStatus": "awaiting_clearance",
+      "summary": "Reserved slot noted in docs/PORTFOLIO_AUDIT.md. Keep unpublished until accurate role details and disclosure clearance are confirmed.",
+      "highlights": [],
+      "links": []
+    }
+  ]
+}
